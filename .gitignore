@@ -1,0 +1,12 @@
+/article
+/results/
+/__pycache__
+/matlabcode
+memo.txt
+/07_assemble_figures.py
+/.venv
+how_to_recalculate.txt
+run_all.sh
+materials/
+review/
+.DS_Store
